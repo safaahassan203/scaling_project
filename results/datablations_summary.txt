@@ -1,0 +1,24 @@
+Datablations validation-loss build summary
+
+Runs parsed: 48
+Datasets: C4, OSCAR
+Model configs: 2b8, 4b2, 8b7
+
+Loss increase relative to the one-epoch run within the same dataset/model/processed-token group:
+  epochs <= 4: n=16, median delta=0.0158, median pct=0.63%
+  epochs > 4: n=26, median delta=0.0694, median pct=2.66%
+  epochs >= 10: n=12, median delta=0.4956, median pct=20.13%
+
+Best empirical epoch count by group, using tail-median validation loss:
+  C4 2b8: epochs=1.00, unique=55B, loss=2.5759
+  C4 4b2: epochs=1.00, unique=84B, loss=2.4504
+  C4 8b7: epochs=1.00, unique=178B, loss=2.3393
+  OSCAR 2b8: epochs=1.00, unique=55B, loss=3.0237
+  OSCAR 4b2: epochs=1.00, unique=84B, loss=2.9247
+  OSCAR 8b7: epochs=1.00, unique=178B, loss=2.8292
+
+Files written:
+  data/processed/datablations_validation_curves.csv
+  data/processed/datablations_final_losses.csv
+  figures/datablations_repetition_penalty.png
+  figures/datablations_loss_vs_unique_fraction.png

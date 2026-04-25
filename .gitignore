@@ -1,0 +1,6 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+
+# Downloaded source data can be regenerated with scripts.
+data/raw/

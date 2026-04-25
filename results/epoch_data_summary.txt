@@ -1,0 +1,26 @@
+Epoch data build summary
+
+Source URL used: https://epoch.ai/data/all_ai_models.csv
+Raw rows: 3,509
+Rows with positive parameters and training compute: 1,232
+Language-domain rows with positive parameters and training compute: 823
+Recent language allocation rows used in figure: 718
+  with Epoch reported dataset size: 494
+  with compute-implied token count: 224
+Recent language rows at >=1e23 FLOP: 320
+
+Actual-to-Chinchilla token ratio among recent language rows:
+  median = 0.855
+  25th percentile = 0.174
+  75th percentile = 2.21
+
+Same ratio using only Epoch reported dataset-size rows:
+  median = 0.585
+  25th percentile = 0.0851
+  75th percentile = 1.75
+
+Files written:
+  data/processed/epoch_models_clean.csv
+  data/processed/epoch_language_models.csv
+  data/processed/epoch_recent_language_allocation.csv
+  figures/epoch_allocation_vs_chinchilla.png

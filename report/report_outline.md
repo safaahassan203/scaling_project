@@ -122,6 +122,18 @@ Main output:
 
 - A regime diagram showing data-rich Chinchilla scaling versus data-constrained repeated-token scaling.
 - Critical thresholds \(F^*(U_{\max})\) where unconstrained optimal data demand reaches the data cap.
+- Empirical repeated-data penalty curves from the datablations validation-loss data.
+
+Current empirical anchor:
+
+- Matched datablations runs compare the same model size and same processed-token budget while varying unique tokens / epochs.
+- In the current processed table, the median validation-loss increase relative to a one-epoch control is about \(0.016\), or \(0.63\%\), up to 4 epochs.
+- Above 4 epochs the median penalty is larger, about \(0.069\), or \(2.66\%\).
+- At 10+ epochs the median penalty is much larger, about \(0.496\), or \(20.13\%\).
+
+Interpretation:
+
+The evidence does not say that repetition immediately breaks scaling. It suggests a softer bottleneck: small amounts of repetition are nearly benign in these runs, while heavy repetition creates a sharp degradation regime.
 
 AM115 connection:
 
