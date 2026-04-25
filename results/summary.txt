@@ -1,0 +1,21 @@
+First-pass AM115 scaling-law analysis
+
+Literature-calibrated baseline parameters:
+  E=1.69, A=406.4, B=410.7, alpha=0.34, beta=0.28
+
+Data threshold F* for U_max=1.0e+13 unique tokens: 5.23e+24 FLOP
+Data threshold F* for U_max=3.0e+13 unique tokens: 3.88e+25 FLOP
+Data threshold F* for U_max=1.0e+14 unique tokens: 3.48e+26 FLOP
+
+At the largest projection point:
+  F=1.00e+29 FLOP
+  projected loss 5/50/95% = 1.687, 1.734, 1.802
+  optimal tokens 5/50/95% = 1.47e+14, 2.28e+15, 3.36e+16
+
+Toy sequential-decision model:
+  maximum VOI in sweep = 0.0020 loss units at F=5.68e+27 FLOP
+
+Generated figures:
+  figures/uncertainty_projection.png
+  figures/regime_diagram.png
+  figures/value_of_information.png
